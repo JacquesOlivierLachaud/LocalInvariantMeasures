@@ -1,0 +1,17 @@
+if (TARGET DGtal)
+  return()
+endif()
+
+include(CPM)
+
+message(STATUS "Fetching DGtal")
+SET(BUILD_EXAMPLES OFF)
+SET(DGTAL_REMOVE_UNINSTALL ON)
+SET(DGTAL_ENABLE_TARGET_INSTALL OFF)
+
+CPMAddPackage(
+  NAME DGtal
+  GITHUB_REPOSITORY "DGtal-team/DGtal"
+  GIT_TAG v2.1
+)
+# GIT_TAG 21f68f235cd8c3b4ec4362d5a1c58913b38f1ca4
